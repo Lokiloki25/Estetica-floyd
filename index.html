@@ -1,0 +1,241 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Estética Floyd · Centro de Belleza</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<div class="particulas" id="particulas"></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="cabecera__logo">
+    <span class="logo-icono">✦</span>
+    <span class="logo-texto">Estética<em>Floyd</em></span>
+  </div>
+  <nav class="cabecera__nav">
+    <a href="#servicios">Servicios</a>
+    <a href="#facial">Facial</a>
+    <a href="#corporal">Corporal</a>
+    <a href="#promos">Promos</a>
+    <a href="#contacto" class="btn-nav">Reservar</a>
+  </nav>
+  <button class="hamburguesa" id="hamburguesa"><span></span><span></span><span></span></button>
+</header>
+
+<div class="menu-movil" id="menuMovil">
+  <a href="#servicios">Servicios</a>
+  <a href="#facial">Facial</a>
+  <a href="#corporal">Corporal</a>
+  <a href="#promos">Promos</a>
+  <a href="#contacto">Reservar</a>
+</div>
+
+<section class="hero">
+  <div class="hero__fondo"></div>
+  <div class="hero__contenido">
+    <p class="hero__ceja">Centro de Estética Avanzada</p>
+    <h1 class="hero__titulo">Tu belleza,<br/><em>redefinida</em></h1>
+    <p class="hero__subtitulo">Tecnología de última generación · Tratamientos personalizados</p>
+    <div class="hero__botones">
+      <a href="#servicios" class="btn-primario">Descubrir tratamientos</a>
+      <a href="#contacto" class="btn-secundario">Agendar consulta</a>
+    </div>
+  </div>
+</section>
+
+<div class="barra-confianza">
+  <div class="barra-confianza__interior">
+    <div class="item-confianza"><span class="numero-confianza">5+</span><span class="etiqueta-confianza">Años de experiencia</span></div>
+    <div class="separador-confianza">✦</div>
+    <div class="item-confianza"><span class="numero-confianza">100%</span><span class="etiqueta-confianza">Tratamientos no invasivos</span></div>
+  </div>
+</div>
+
+<section class="seccion" id="servicios">
+  <div class="seccion__encabezado">
+    <p class="seccion__ceja">Nuestros Tratamientos</p>
+    <h2 class="seccion__titulo">Tecnología que <em>transforma</em></h2>
+  </div>
+ <div class="grid-categorias">
+  <div class="tarjeta-categoria">
+    <div class="tarjeta-categoria__cuerpo">
+      <h3>Tratamientos Faciales</h3>
+      <p>Rejuvenecimiento, firmeza y luminosidad.</p>
+      <a href="#facial" class="enlace-flecha">Ver tratamientos →</a>
+    </div>
+  </div>
+
+  <div class="tarjeta-categoria">
+    <div class="tarjeta-categoria__cuerpo">
+      <h3>Tratamientos Corporales</h3>
+      <p>Modelado y reducción sin cirugía.</p>
+      <a href="#corporal" class="enlace-flecha">Ver tratamientos →</a>
+    </div>
+  </div>
+
+  <div class="tarjeta-categoria">
+    <div class="tarjeta-categoria__cuerpo">
+      <h3>Depilación Láser</h3>
+      <p>Resultados duraderos, piel suave.</p>
+      <a href="#depilacion" class="enlace-flecha">Ver tratamientos →</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="seccion seccion--oscura" id="facial">
+  <div class="seccion__encabezado">
+    <p class="seccion__ceja">Facial</p>
+    <h2 class="seccion__titulo">Rostro radiante <em>joven</em></h2>
+  </div>
+  <div class="grid-tratamientos">
+    <div class="tarjeta-tratamiento">
+      <div class="tarjeta-tratamiento__imagen">
+        <img src="./img/dermapen.jpg" alt="Exosomas + Dermapen" loading="lazy" decoding="async" width="400" height="280">
+      </div>
+      <div class="tarjeta-tratamiento__contenido">
+        <h3 class="tarjeta-tratamiento__titulo">Exosomas + Dermapen</h3>
+        <ul class="tarjeta-tratamiento__beneficios"><li>Reduce arrugas</li><li>Regeneración celular</li><li>Luminosidad e hidratación</li></ul>
+        <a href="#contacto" class="btn-tarjeta">Reservar turno</a>
+      </div>
+    </div>
+    <div class="tarjeta-tratamiento">
+      <div class="tarjeta-tratamiento__imagen">
+        <img src="./img/hifu24.jpg" alt="HIFU 24D" loading="lazy" decoding="async" width="400" height="280">
+      </div>
+      <div class="tarjeta-tratamiento__contenido">
+        <h3 class="tarjeta-tratamiento__titulo">HIFU 24D</h3>
+        <ul class="tarjeta-tratamiento__beneficios"><li>Lifting sin cirugía</li><li>Piel más firme</li><li>Sin tiempo de recuperación</li></ul>
+        <a href="#contacto" class="btn-tarjeta">Reservar turno</a>
+      </div>
+    </div>
+    <div class="tarjeta-tratamiento">
+      <div class="tarjeta-tratamiento__imagen">
+        <img src="./img/mascara led.jpg" alt="Máscara LED" loading="lazy" decoding="async" width="400" height="280">
+      </div>
+      <div class="tarjeta-tratamiento__contenido">
+        <h3 class="tarjeta-tratamiento__titulo">Máscara LED</h3>
+        <ul class="tarjeta-tratamiento__beneficios"><li>7 colores, 7 soluciones</li><li>Anti-acné y anti-edad</li><li>Estimula colágeno</li></ul>
+        <a href="#contacto" class="btn-tarjeta">Reservar turno</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="corporal">
+  <div class="seccion__encabezado">
+    <p class="seccion__ceja">Corporal</p>
+    <h2 class="seccion__titulo">Moldea tu figura <em>sin cirugía</em></h2>
+  </div>
+  <div class="grid-tratamientos">
+    <div class="tarjeta-tratamiento">
+      <div class="tarjeta-tratamiento__imagen">
+        <img src="./img/crio radiofrecuencia.jpg" alt="Crio Radiofrecuencia" loading="lazy" decoding="async" width="400" height="280">
+      </div>
+      <div class="tarjeta-tratamiento__contenido">
+        <h3 class="tarjeta-tratamiento__titulo">Crio Radiofrecuencia</h3>
+        <ul class="tarjeta-tratamiento__beneficios"><li>Reafirma la piel</li><li>Reduce flacidez</li><li>Favorece circulación</li></ul>
+        <a href="#contacto" class="btn-tarjeta">Reservar turno</a>
+      </div>
+    </div>
+    <div class="tarjeta-tratamiento">
+      <div class="tarjeta-tratamiento__imagen">
+        <img src="./img/vela slim.jpg" alt="Vela Slim" loading="lazy" decoding="async" width="400" height="280">
+      </div>
+      <div class="tarjeta-tratamiento__contenido">
+        <h3 class="tarjeta-tratamiento__titulo">Vela Slim</h3>
+        <ul class="tarjeta-tratamiento__beneficios"><li>Reduce celulitis</li><li>Moldea la silueta</li><li>Piel más firme</li></ul>
+        <a href="#contacto" class="btn-tarjeta">Reservar turno</a>
+      </div>
+    </div>
+    <div class="tarjeta-tratamiento">
+      <div class="tarjeta-tratamiento__imagen">
+        <img src="./img/lipolaser.jpg" alt="Lipoláser" loading="lazy" decoding="async" width="400" height="280">
+      </div>
+      <div class="tarjeta-tratamiento__contenido">
+        <h3 class="tarjeta-tratamiento__titulo">Lipoláser</h3>
+        <ul class="tarjeta-tratamiento__beneficios"><li>Reduce grasa localizada</li><li>Disminuye centímetros</li><li>Sin cirugía</li></ul>
+        <a href="#contacto" class="btn-tarjeta">Reservar turno</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--gradiente" id="depilacion">
+  <div class="diseno-depilacion">
+    <div>
+      <p class="seccion__ceja">Depilación</p>
+      <h2 class="seccion__titulo">Piel suave para <em>siempre</em></h2>
+      <div class="beneficios-numerados">
+        <div class="beneficio-num"><span class="numero">01</span><div><strong>Resultados duraderos</strong><p>El vello desaparece progresivamente</p></div></div>
+        <div class="beneficio-num"><span class="numero">02</span><div><strong>Menos irritación</strong><p>Sin cortes ni foliculitis</p></div></div>
+        <div class="beneficio-num"><span class="numero">03</span><div><strong>Ahorro de tiempo</strong><p>Olvida la depilación constante</p></div></div>
+      </div>
+      <a href="#contacto" class="btn-primario">Consultar turnos disponibles</a>
+    </div>
+    <div class="depilacion-visual">
+      <img src="./img/depilacion.jpg" alt="Depilación Láser Diodo" loading="lazy" decoding="async" width="500" height="280">
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--oscura" id="promos">
+  <div class="tarjeta-promo">
+    <div class="tarjeta-promo__izquierda">
+      <div class="promo-insignia">🔥 PROMO IMPERDIBLE 🔥</div>
+      <h3>HIFU 22D MAX + Liposonic</h3>
+      <ul class="promo-beneficios"><li>✓ Reafirma y tonifica</li><li>✓ Reduce grasa localizada</li><li>✓ Efecto lifting sin cirugía</li></ul>
+      <div class="promo-precio"><span class="precio-etiqueta">Precio promocional</span><div class="precio-cantidad">$139.000</div></div>
+      <a href="#contacto" class="btn-primario">Quiero esta promo</a>
+    </div>
+    <div class="tarjeta-promo__derecha">
+      <div class="promo-caracteristica"><span class="caracteristica-icono">🎯</span><div><strong>HIFU 22D MAX</strong><p>Lifting facial sin cirugía</p></div></div>
+      <div class="promo-caracteristica"><span class="caracteristica-icono">💫</span><div><strong>Liposonic</strong><p>Eliminación de grasa localizada</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--cta" id="contacto">
+  <div class="cta-contenido">
+    <p class="seccion__ceja">¿Lista para empezar?</p>
+    <h2 class="cta-titulo">Agendá tu consulta <em>gratis</em></h2>
+    <form id="formularioContacto">
+      <div class="fila-formulario">
+        <input type="text" id="nombre" placeholder="Tu nombre" class="input-formulario" required />
+        <input type="tel" id="telefono" placeholder="Tu WhatsApp" class="input-formulario" required />
+      </div>
+      <select id="tratamiento" class="input-formulario select-formulario" required>
+        <option value="" disabled selected>¿Qué tratamiento te interesa?</option>
+        <option value="Exosomas + Dermapen">Exosomas + Dermapen</option>
+        <option value="HIFU 24D">HIFU 24D</option>
+        <option value="Máscara LED">Máscara LED</option>
+        <option value="Crio Radiofrecuencia">Crio Radiofrecuencia</option>
+        <option value="Vela Slim">Vela Slim</option>
+        <option value="Lipoláser">Lipoláser</option>
+        <option value="Depilación Láser">Depilación Láser</option>
+        <option value="Promo HIFU + Liposonic">Promo HIFU + Liposonic</option>
+      </select>
+      <button type="submit" class="btn-enviar">Enviar consulta por WhatsApp ✦</button>
+    </form>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="pie__interior">
+    <div class="pie__marca"><span class="logo-icono">✦</span><span class="logo-texto">Estética<em>Floyd</em></span><p>Centro de belleza avanzada · Tratamientos no invasivos</p></div>
+    <div class="pie__enlaces"><h4>Servicios</h4><a href="#facial">Tratamientos Faciales</a><a href="#corporal">Tratamientos Corporales</a><a href="#depilacion">Depilación Láser</a><a href="#promos">Promociones</a></div>
+    <div class="pie__contacto"><h4>Contacto</h4><p>📞 +54 9 11 3158-7707</p><p>✉️ yg321395@gmail.com</p><p>República 1978, Rafael Calzada</p></div>
+  </div>
+  <div class="pie__inferior"><p>© 2026 Estética Floyd · Todos los derechos reservados</p></div>
+</footer>
+
+<div class="toast" id="toast">✨ ¡Consulta enviada! Te contactamos pronto ✨</div>
+
+<script src="./script/scripts.js"></script>
+</body>
+</html>
+```
